@@ -1,4 +1,4 @@
 .env
 test_db.go
-server
+/server
 /db/sqlc/*.go.bak
